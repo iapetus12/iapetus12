@@ -22,6 +22,15 @@ Instalo, configuro y mantengo equipos y redes, y ayudo a las personas a sacar pa
 - **Copias de seguridad** — backup, restauración y buenas prácticas de protección del puesto.
 - **Aplicaciones** — ofimática, correo, antivirus y utilidades.
 
+## Experiencia
+
+**Prácticas — Quick Computers** · tardes de 15:00 a 19:00 *(en curso)*
+
+- **Devoluciones de grandes marcas** (Amazon, PcComponentes, MediaMarkt): revisión de los equipos, registro en Excel y preparación para reventa con etiqueta propia hecha en Canva e impresa.
+- **Sistemas operativos:** instalación y configuración de **Windows 11 Pro**. Recuperación de un **Ubuntu** con las contraseñas de usuario y root perdidas: montaje del disco (`lsblk -f`, `mount`) y cambio de contraseña con `chroot` desde una terminal.
+- **Portátiles:** desmontaje completo del equipo y de la pantalla para identificar el modelo y su repuesto.
+- **Diagnóstico y datos:** actualización de ESET, análisis de un pantallazo azul y copia de seguridad de los perfiles con **Hiren's BootCD PE** antes de reinstalar Windows.
+
 ## Formación
 
 **Certificado de Profesionalidad en Sistemas Microinformáticos** · CEINA, Igualada *(en curso)*
