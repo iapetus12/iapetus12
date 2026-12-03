@@ -4,7 +4,8 @@
 
 Instalo, configuro y mantengo equipos y redes, y ayudo a las personas a sacar partido a su tecnología. Trabajo a diario con **Windows y Linux (Arch)** y documento todo lo que aprendo en mi laboratorio.
 
-> 🔎 **Busco prácticas en empresa (150 h) o primer empleo** como técnico microinformático o soporte helpdesk
+> 🛠️ **Prácticas en curso:** 150 h en **Quick Computers** (tardes, 15:00–19:00)
+> 🔎 **Abierto a mi primer empleo** como técnico microinformático o soporte helpdesk
 > 📍 Igualada (Anoia) — presencial, híbrido o remoto
 > ✉️ iapetus07@gmail.com
 
@@ -28,7 +29,7 @@ Instalo, configuro y mantengo equipos y redes, y ayudo a las personas a sacar pa
 - Instalación y configuración de sistemas operativos
 - Redes locales
 - Aplicaciones microinformáticas
-- **150 h de prácticas en empresa**
+- **150 h de prácticas en empresa** — realizándolas en Quick Computers
 
 ## Proyectos
 
