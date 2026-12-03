@@ -24,7 +24,7 @@ Instalo, configuro y mantengo equipos y redes, y ayudo a las personas a sacar pa
 
 ## Experiencia
 
-**Prácticas — Quick Computers** · tardes de 15:00 a 19:00 *(en curso)*
+**Prácticas — Quick Computers** · Igualada · tardes de 15:00 a 19:00 *(desde el 30 de noviembre de 2026, en curso)*
 
 - **Devoluciones de grandes marcas** (Amazon, PcComponentes, MediaMarkt): revisión de los equipos, registro en Excel y preparación para reventa con etiqueta propia hecha en Canva e impresa.
 - **Sistemas operativos:** instalación y configuración de **Windows 11 Pro**. Recuperación de un **Ubuntu** con las contraseñas de usuario y root perdidas: montaje del disco (`lsblk -f`, `mount`) y cambio de contraseña con `chroot` desde una terminal.
